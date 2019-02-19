@@ -1,5 +1,7 @@
 Welcome to the NassApp wiki!Project 3 part A
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/800px-MVC-Process.svg.png)
+
 Group Name: NASS
  
 Group Members: Cynthia Ashby
